@@ -1578,3 +1578,92 @@ h6 {
         margin-bottom: 25px;
     }
 }
+
+
+/* About Us Section
+--------------------------------*/
+
+
+/* careers Section
+--------------------------------*/
+
+#careers {
+    padding: 80px 0;
+}
+
+#careers .about-content {
+    padding-top: 40px;
+}
+
+#careers .about-content h2 {
+    color: #413e66;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+}
+
+#careers .about-content h3 {
+    color: #696592;
+    font-weight: 400;
+    font-size: 22px;
+    font-style: italic;
+}
+
+#careers .about-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+#careers .about-content ul li {
+    padding-bottom: 10px;
+}
+
+#careers .about-content {
+    line-height: 1;
+}
+
+#careers .about-content ul li i {
+    font-size: 20px;
+    padding-right: 4px;
+    color: #1bb1dc;
+}
+
+#careers .about-img {
+    position: relative;
+    margin: 45% 30px 30px 0px;
+}
+
+#careers .about-img img {
+    width: 100%;
+    border: 8px solid #fff;
+    transition: .5s;
+}
+
+#careers .about-img img:hover {
+    width: 100%;
+    -webkit-transform: scale(1.03);
+    transform: scale(1.03);
+}
+
+#careers .about-img::before {
+    position: absolute;
+    left: -31px;
+    top: -30px;
+    width: 90%;
+    height: 92%;
+    z-index: -1;
+    content: '';
+    background-color: #ebf1fa;
+    transition: .5s;
+}
+
+#careers .about-img::after {
+    position: absolute;
+    right: -31px;
+    bottom: -30px;
+    width: 90%;
+    height: 92%;
+    z-index: -1;
+    content: '';
+    background-color: #ebf1fa;
+    transition: .5s;
+}
